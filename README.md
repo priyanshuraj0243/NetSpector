@@ -6,6 +6,8 @@ NetSpector is a high-performance, multi-threaded Deep Packet Inspection (DPI) en
 
 Unlike standard firewalls that restrict filtering to Layer 3/Layer 4 headers, NetSpector reconstructs network flows and parses application-layer payloads (such as TLS Client Hello messages and HTTP Host headers) to make intelligent routing and blocking decisions.
 
+![App Screenshot](docs/screenshot.png)
+
 ## Core Features
 
 *   **Custom PCAP Parser:** Reads and writes PCAP files natively without relying on heavy external dependencies like `libpcap`.
